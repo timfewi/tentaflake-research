@@ -1,5 +1,10 @@
 # tentaflake-research
 
+> [!WARNING]
+> **Archived (December 2026).** tentaflake-research is no longer maintained.
+> Pins and dependencies are outdated. Do not use it in production. The code
+> stays available for reference under the MIT license.
+
 An isolated public research service for AI agents, extracted from the MIT-licensed
 `secure-research-tool`. One research service handles web search, public HTTP/PDF
 retrieval, browser reading and saved evidence. Model requests stay with the
